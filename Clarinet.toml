@@ -1,0 +1,33 @@
+[project]
+name = "vibeonstacks"
+description = "Youth mental‑health crisis centre registry built for the Stacks hackathon"
+
+## Contract registration
+## Each contract must be listed here with its path, Clarity version and the epoch
+## to compile against.  Using "latest" ensures you benefit from the newest
+## language features available in your installed version of Clarinet.
+
+[contracts.main-contract]
+path = "contracts/main-contract.clar"
+clarity_version = 3
+epoch = "latest"
+
+[contracts.helper-contract]
+path = "contracts/helper-contract.clar"
+clarity_version = 3
+epoch = "latest"
+
+[contracts.hello-world]
+path = "contracts/hello-world.clar"
+clarity_version = 3
+epoch = "latest"
+
+## REPL analysis configuration
+[repl_analysis]
+passes = ["check_checker"]
+
+[repl_analysis.check_checker]
+strict = false
+trustedSender = false
+trusted_caller = false
+callee_filter = false
